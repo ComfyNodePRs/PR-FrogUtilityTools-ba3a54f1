@@ -94,7 +94,7 @@ class RibbityLibraryLoRARemapper:
     RETURN_TYPES = ("STRING",)
     RETURN_NAMES = ("report",)
     FUNCTION = "remap"
-    CATEGORY = "Ribbity/Utility"
+    CATEGORY = "🐸 Frog Utility Tools"
     OUTPUT_NODE = True
 
     def remap(self, lora_root, dry_run):
@@ -116,9 +116,9 @@ class RibbityLibraryLoRARemapper:
             return ("Library is empty or could not be read.",)
 
         # Scan LoRA root for all files
-        print("[LibraryLoRARemapper] Scanning LoRA root...")
+        print("[🐸 Library LoRA Remapper] Scanning LoRA root...")
         lora_map = _scan_lora_root(lora_root_path)
-        print(f"[LibraryLoRARemapper] Found {len(lora_map)} LoRA file(s).")
+        print(f"[🐸 Library LoRA Remapper] Found {len(lora_map)} LoRA file(s).")
 
         lines = [
             f"=== Library LoRA Remapper {'(DRY RUN)' if dry_run else '(LIVE)'} ===",
@@ -178,7 +178,7 @@ class RibbityLibraryLoRARemapper:
             lines.append("")
             lines.append(f"✔ Saved. Backup created in Patches/Backup/.")
             lines.append("Click Refresh in the Library node to update.")
-            print(f"[LibraryLoRARemapper] Remapped {remapped} LoRA ref(s).")
+            print(f"[🐸 Library LoRA Remapper] Remapped {remapped} LoRA ref(s).")
         elif dry_run:
             lines.append("")
             lines.append("DRY RUN — nothing saved. Set dry_run=OFF to apply.")
@@ -187,8 +187,8 @@ class RibbityLibraryLoRARemapper:
 
 
 NODE_CLASS_MAPPINGS = {
-    "RibbityLibraryLoRARemapper": RibbityLibraryLoRARemapper,
+    "FrogLibraryLoRARemapper": RibbityLibraryLoRARemapper,
 }
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "RibbityLibraryLoRARemapper": "Library LoRA Remapper",
+    "FrogLibraryLoRARemapper": "🐸 Library LoRA Remapper",
 }

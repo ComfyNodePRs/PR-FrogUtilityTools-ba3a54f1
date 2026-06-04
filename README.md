@@ -1,15 +1,15 @@
-# Ribbity Utility Tools
+# 🐸 Frog Utility Tools
 
-A maintenance utility pack for [ComfyUI](https://github.com/comfyanonymous/ComfyUI).  
-Companion to [FrogNodePack](https://github.com/RabbitThatIsPink/FrogNodePack) — works with any pack that stores a `data/prompts.json` library.
+Maintenance utilities for [ComfyUI](https://github.com/comfyanonymous/ComfyUI).  
+Companion to [🐸 Frog Node Pack](https://github.com/RabbitThatIsPink/FrogNodePack) — works with any pack that stores a `data/prompts.json` library.
 
 ---
 
 ## Installation
 
-1. Copy the `Ribbity_Utility_Tools` folder into your ComfyUI `custom_nodes` directory.
+1. Copy the `Frog_Utility_Tools` folder into your ComfyUI `custom_nodes` directory.
 2. Restart ComfyUI.
-3. Nodes appear under the **Ribbity/Utility** category.
+3. Nodes appear under the **🐸 Frog Utility Tools** category in the node search.
 
 ---
 
@@ -17,7 +17,7 @@ Companion to [FrogNodePack](https://github.com/RabbitThatIsPink/FrogNodePack) �
 
 ---
 
-### Library LoRA Remapper
+### 🐸 Library LoRA Remapper
 
 Scans all prompt library entries for broken LoRA references (files that no longer exist at their stored path), then auto-remaps them by scanning your LoRA root folder for a filename match.
 
@@ -33,7 +33,7 @@ When `dry_run` is OFF and remaps are applied, a backup of `prompts.json` is save
 
 ---
 
-### Library Culler
+### 🐸 Library Culler
 
 Removes entries from the prompt library by name pattern, tag, or both. Supports dry-run mode to preview what would be deleted before committing.
 
@@ -50,8 +50,7 @@ A backup of `prompts.json` is saved automatically before any deletion.
 
 ## Compatibility
 
-- FrogNodePack (primary target)
-- Ribbity_Node_Suite / RibbityNodeSuite
+- 🐸 Frog Node Pack (primary target)
 - Any ComfyUI pack that stores its library at `<pack>/data/prompts.json`
 - ComfyUI Desktop and Windows Portable
 - Python 3.10+

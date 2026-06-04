@@ -108,13 +108,13 @@ class RibbityLibraryCuller:
     RETURN_TYPES = ("STRING",)
     RETURN_NAMES = ("report",)
     FUNCTION = "cull"
-    CATEGORY = "Ribbity/Utility"
+    CATEGORY = "🐸 Frog Utility Tools"
     OUTPUT_NODE = True
 
     def cull(self, name_pattern, tag_filter, match_mode, dry_run):
         prompts_file = _find_prompts_file()
         if prompts_file is None:
-            return ("ERROR: Could not find prompts.json. Make sure Ribbity_Node_Suite is installed.",)
+            return ("ERROR: Could not find prompts.json. Make sure FrogNodePack is installed.",)
 
         if not name_pattern.strip() and not tag_filter.strip():
             return ("ERROR: Provide at least a name pattern or tag filter.",)
@@ -163,7 +163,7 @@ class RibbityLibraryCuller:
                 lines.append("")
                 lines.append(f"✔ Deleted {len(matches)} entries. Backup saved to Patches/Backup/.")
                 lines.append("Click Refresh in the Library node to update the gallery.")
-                print(f"[LibraryCuller] Deleted {len(matches)} entries from {prompts_file}")
+                print(f"[🐸 Library Culler] Deleted {len(matches)} entries from {prompts_file}")
             else:
                 lines.append("")
                 lines.append("Nothing to delete.")
@@ -172,8 +172,8 @@ class RibbityLibraryCuller:
 
 
 NODE_CLASS_MAPPINGS = {
-    "RibbityLibraryCuller": RibbityLibraryCuller,
+    "FrogLibraryCuller": RibbityLibraryCuller,
 }
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "RibbityLibraryCuller": "Library Culler",
+    "FrogLibraryCuller": "🐸 Library Culler",
 }
